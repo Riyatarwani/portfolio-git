@@ -15,39 +15,36 @@ function Home2() {
         <Row>
           <Col md={8} className="home-about-description">
             <h1 style={{ fontSize: "2.6em" }}>
-              LET ME <span className="purple"> INTRODUCE </span> MYSELF
+              Where <span className="purple"> Passion </span> Meets Code
             </h1>
             <p className="home-about-body">
-              I fell in love with programming and I have at least learnt
-              something, I think… 🤷‍♂️
+             My journey into programming began with curiosity, and over time it transformed into a genuine passion. 
               <br />
-              <br />I am fluent in classics like
+              <br />I have gained hands-on experience as a
               <i>
-                <b className="purple"> java, javascript and Mysql </b>
+                <b className="purple"> Node.js Intern at Codezilla, where I worked on building scalable 
+backend services, designing RESTful APIs, and managing databases using MongoDB and PostgreSQL. </b>
               </i>
               <br />
               <br />
-              My field of Interest's are building &nbsp;
+              Exploring Artificial Intelligence and Machine Learning has strengthened my interest in creating 
+solutions that make an impact. I have also completed certifications in &nbsp;
               <i>
-                <b className="purple">solutions to real life problems </b> and
-                also in areas related to{" "}
-                <b className="purple">
-                 Artificial Intelligence
+                <b className="purple">DBMS, Machine Learning, and 
+Oracle AI Foundations,</b> 
+                <b>
+                 which helped me build a strong technical foundation.
                 </b>
               </i>
               <br />
               <br />
-              Whenever possible, I also apply my passion for developing products
-              with <b className="purple">Node.js</b> and
+             I enjoy learning new technologies, participating in hackathons, and contributing to collaborative 
+projects. Along with technical work, I’ve anchored events, volunteered at workshops, and actively 
+engaged in problem-solving activitiesexperiences that shaped my confidence and teamwork abilities.
+
               <i>
-                <b className="purple">
-                  {" "}
-                  Modern Javascript Library and Frameworks
-                </b>
-              </i>
-              &nbsp; like
-              <i>
-                <b className="purple"> React.js </b>
+                <b>I believe in continuous learning, practical experience, and building solutions that matter. Every step in my journey contributes to becoming a stronger and more skilled developer.
+</b>
               </i>
             </p>
           </Col>
@@ -66,7 +63,7 @@ function Home2() {
             <ul className="home-about-social-links">
               <li className="social-icons">
                 <a
-                  href="https://github.com/rishita-badole"
+                  href="https://github.com/Riyatarwani"
                   target="_blank"
                   rel="noreferrer"
                   className="icon-colour  home-social-icons"
@@ -76,22 +73,12 @@ function Home2() {
               </li>
               <li className="social-icons">
                 <a
-                  href="https://www.linkedin.com/in/rishita-badole-446541211/"
+                  href="https://linkedin.com/in/riyatarwani"
                   target="_blank"
                   rel="noreferrer"
                   className="icon-colour  home-social-icons"
                 >
                   <FaLinkedinIn />
-                </a>
-              </li>
-              <li className="social-icons">
-                <a
-                  href="https://www.instagram.com/rishitaaa_04"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="icon-colour home-social-icons"
-                >
-                  <AiFillInstagram />
                 </a>
               </li>
             </ul>

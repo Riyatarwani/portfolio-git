@@ -8,6 +8,9 @@ import {
   DiJava,
   DiMysql,
   DiLinux,
+  DiPython,
+  DiMongodb,
+  DiPostgresql,
 } from "react-icons/di";
 import {
   SiPostgresql,
@@ -17,7 +20,7 @@ function Techstack() {
   return (
     <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
       <Col xs={4} md={2} className="tech-icons">
-        <DiJava />
+        <DiPython />
       </Col>
       <Col xs={4} md={2} className="tech-icons">
         <DiJavascript1 />
@@ -26,13 +29,10 @@ function Techstack() {
         <DiNodejs />
       </Col>
       <Col xs={4} md={2} className="tech-icons">
-        <DiMysql />
+        <DiMongodb />
       </Col>
       <Col xs={4} md={2} className="tech-icons">
-        <DiLinux/>
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <DiReact />
+        <DiPostgresql/>
       </Col>
       <Col xs={4} md={2} className="tech-icons">
         <DiGit />

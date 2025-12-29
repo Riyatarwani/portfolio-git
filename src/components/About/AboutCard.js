@@ -8,33 +8,38 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hi Everyone, I am <span className="purple">Rishita Badole </span>
+            Hi Everyone, I am <span className="purple">Riya Tarwani </span>
             from <span className="purple"> Madhya Pradesh, India.</span>
             <br />
-            I am currently pursuing Master's in Computer Applications from
-            Savitribai Phule Pune University.
+            I have completed my Master's in Computer Applications from
+            Acropolis Institute of Technology & Research, Indore,
+            where I built a strong foundation in software development and backend engineering.
             <br />
-            I have completed graduation in the same from DAVV.
+            I hold a Bachelor's degree in Computer Applications from
+            Shri Vaishnav Institute of Management and Science, affiliated with DAVV.
             <br />
             <br />
-            Apart from programming, some other activities that I love to do!
+            Apart from programming, I enjoy spending my time on activities
+            that bring creativity and balance to my life.
           </p>
+
           <ul>
             <li className="about-activity">
-              <ImPointRight /> Oratory and Presentation
+              <ImPointRight /> Reading Books
             </li>
             <li className="about-activity">
-              <ImPointRight /> Writing and Creating Content
+              <ImPointRight /> Sketching
             </li>
             <li className="about-activity">
-              <ImPointRight /> Music and Reading
+              <ImPointRight /> Dancing
             </li>
           </ul>
+
 
           <p style={{ color: "rgb(155 126 172)" }}>
             "Strive to build things that make a difference!"{" "}
           </p>
-          <footer className="blockquote-footer">Rishita</footer>
+          <footer className="blockquote-footer">Riya</footer>
         </blockquote>
       </Card.Body>
     </Card>

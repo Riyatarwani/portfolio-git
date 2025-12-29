@@ -7,9 +7,8 @@ function Type() {
       options={{
         strings: [
           "Software Developer",
-          "Communicator",
           "Tech Enthusiast",
-          "Open Source Contributor",
+          "Problem Solver",
         ],
         autoStart: true,
         loop: true,

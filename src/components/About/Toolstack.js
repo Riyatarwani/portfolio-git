@@ -4,19 +4,21 @@ import {
   SiVisualstudiocode,
   SiWindows,
   SiLinux,
-  SiGithub
+  SiGithub,
+  SiPostman,
+  SiJira
 } from "react-icons/si";
 
 function Toolstack() {
   return (
     <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
       <Col xs={4} md={2} className="tech-icons">
-        <SiWindows />
+        <SiPostman/>
       </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiLinux />
+       <Col xs={4} md={2} className="tech-icons">
+        <SiJira/>
       </Col>
-      <Col xs={4} md={2} className="tech-icons">
+    <Col xs={4} md={2} className="tech-icons">
         <SiGithub />
       </Col>
       <Col xs={4} md={2} className="tech-icons">

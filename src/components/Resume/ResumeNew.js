@@ -7,9 +7,10 @@ import { AiOutlineDownload } from "react-icons/ai";
 function ResumeNew() {
   const [width, setWidth] = useState(window.innerWidth);
 
-  const googleDriveFileId = "17lln5IZylihjr2SFLMvBHo7KMKUePgubyPIEb90xm70"; // Your file ID
-  const downloadLink = `https://drive.google.com/uc?export=download&id=${googleDriveFileId}`;
-  const previewLink = `https://docs.google.com/document/d/${googleDriveFileId}/preview`;
+const googleDriveFileId = "17oqi2YjzPI-xdS6EjxSt6MxZDg8z1MTe";
+
+const downloadLink = `https://drive.google.com/uc?export=download&id=${googleDriveFileId}`;
+const previewLink = `https://drive.google.com/file/d/${googleDriveFileId}/preview`;
 
   useEffect(() => {
     const handleResize = () => setWidth(window.innerWidth);

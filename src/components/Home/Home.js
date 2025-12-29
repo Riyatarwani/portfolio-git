@@ -22,7 +22,7 @@ function Home() {
 
               <h1 className="heading-name">
                 I'M
-                <strong className="main-name"> RISHITA BADOLE</strong>
+                <strong className="main-name"> RIYA TARWANI </strong>
               </h1>
 
               <div style={{ padding: 50, textAlign: "left" }}>
